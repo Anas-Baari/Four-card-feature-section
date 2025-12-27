@@ -1,0 +1,115 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Poppins, sans-serif;
+    font-weight: 400;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(212, 6%, 44%);
+    font-size: 15px;
+    line-height: 1.5rem;
+}
+
+/* styling for header */
+header {
+    text-align: center;
+    margin-block-end: 18px
+}
+
+header h1 {
+    margin-block-start: 30px;
+    line-height: 2rem;
+}
+
+header h1 span:first-child {
+    font-weight: 200;
+}
+
+header h1 span:last-child {
+    display: block;
+    font-weight: 600;
+}
+
+header p {
+    margin-block-start: 10px;
+    max-width: 320px;
+}
+
+/* styling the cards globally */
+.card {
+    position: relative;
+    background-color: hsl(0, 0%, 100%);
+    padding-inline: 20px;
+    padding-block-start: 15px;
+    padding-block-end: 90px;
+    margin-inline: 15px;
+    margin-block-end: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* styling the heading of cards */
+.card h2 {
+    color: hsl(234, 12%, 34%);
+    font-weight: 600;
+}
+
+/* styling the icons */
+.card img {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+/* styling the supervisor card */
+.supervisor {
+    border-top: 3px solid hsl(180, 62%, 55%);
+}
+
+/* styling the team-builder card */
+.team-builder {
+    border-top: 3px solid hsl(0, 78%, 62%);
+}
+
+/* styling the karma card */
+.karma {
+    border-top: 3px solid hsl(34, 97%, 64%);
+}
+
+/* styling the calculator card */
+.calculator {
+    border-top: 3px solid hsl(212, 86%, 64%);
+}
+
+
+/* styling the media query */
+@media (min-width: 1024px) {
+    /* styling the desktop design */
+    main {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+        gap: 30px;
+        align-items: center;
+        max-width: 1100px;
+        margin-inline: auto ;
+        height: 200px;
+    }
+    .card {
+        margin-inline: 0;
+    }
+    .middle-columns {
+        display: flex;
+        flex-direction: column;
+    }
+    header {
+        margin-block-end: 12px;
+    }
+    header p {
+        margin-inline: auto;
+    }
+}
+
+
